@@ -1,0 +1,35 @@
+# Week 8 Application Change Log
+
+## App Name
+	- FileMake 2.0
+
+## Previous Version
+My previous Folder Maker App could:
+- Create a folder system
+
+
+## New Version
+This version adds:
+- JSON saving: Name and rank
+- NuGet/package use: Newtonsoft.Json
+- File save location: Desktop
+- Three TODO items completed:
+
+## TODO Items I Chose
+1. TODO item: Create A Json file for the Project Class
+   - What I changed: Changed names to fit my project
+   - Why it improves the app: Allowed the project to use Json to save information
+
+2. TODO item:
+   - What I changed: Serialize Project Class
+   - Why it improves the app: Allows app to remember information
+
+3. TODO item:
+   - What I changed: Add Json package to the resources
+   - Why it improves the app: Allows the use of JSON so information can be remembered
+
+## Testing Notes
+- What worked: Adding text to make layout look better in initial screen
+- What failed: stopping the ap after folder system creation
+- What I fixed: none
+- What I would improve in version 2.1: How the app looks

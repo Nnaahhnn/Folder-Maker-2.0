@@ -1,0 +1,14 @@
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\bin\Debug\QuickJson.exe.config
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\bin\Debug\QuickJson.exe
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\bin\Debug\QuickJson.pdb
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\bin\Debug\QuickJson.xml
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\bin\Debug\Newtonsoft.Json.dll
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\bin\Debug\Newtonsoft.Json.xml
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.vbproj.AssemblyReference.cache
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.Resources.resources
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.vbproj.GenerateResource.cache
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.vbproj.CoreCompileInputs.cache
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.vbproj.Up2Date
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.exe
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.xml
+C:\Users\free4\OneDrive\Documents\VS Projects\CS120\Week 8\QuickJson\obj\Debug\QuickJson.pdb
