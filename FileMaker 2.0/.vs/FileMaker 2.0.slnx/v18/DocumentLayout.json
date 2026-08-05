@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 8\\FileMaker 2.0\\",
+  "WorkspaceRootPath": "C:\\Users\\free4\\OneDrive\\Documents\\GitHub\\Folder Maker 2.0\\FileMaker 2.0\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|c:\\users\\free4\\onedrive\\documents\\vs projects\\cs120\\week 8\\filemaker 2.0\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|solutionrelative:module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|C:\\Users\\free4\\OneDrive\\Documents\\GitHub\\Folder Maker 2.0\\FileMaker 2.0\\explorer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|solutionrelative:explorer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 8\\FileMaker 2.0\\explorer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|solutionrelative:explorer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|c:\\users\\free4\\onedrive\\documents\\github\\folder maker 2.0\\filemaker 2.0\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{3B4EF351-8741-471C-AF1E-8A5DF8C937A3}|FileMaker 2.0.vbproj|solutionrelative:module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,15 +18,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Explorer.vb",
-              "DocumentMoniker": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 8\\FileMaker 2.0\\Explorer.vb",
+              "DocumentMoniker": "C:\\Users\\free4\\OneDrive\\Documents\\GitHub\\Folder Maker 2.0\\FileMaker 2.0\\Explorer.vb",
               "RelativeDocumentMoniker": "Explorer.vb",
-              "ToolTip": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 8\\FileMaker 2.0\\Explorer.vb",
+              "ToolTip": "C:\\Users\\free4\\OneDrive\\Documents\\GitHub\\Folder Maker 2.0\\FileMaker 2.0\\Explorer.vb",
               "RelativeToolTip": "Explorer.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
@@ -35,13 +35,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Module1.vb",
-              "DocumentMoniker": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 8\\FileMaker 2.0\\Module1.vb",
+              "DocumentMoniker": "C:\\Users\\free4\\OneDrive\\Documents\\GitHub\\Folder Maker 2.0\\FileMaker 2.0\\Module1.vb",
               "RelativeDocumentMoniker": "Module1.vb",
-              "ToolTip": "C:\\Users\\free4\\OneDrive\\Documents\\VS Projects\\CS120\\Week 8\\FileMaker 2.0\\Module1.vb",
+              "ToolTip": "C:\\Users\\free4\\OneDrive\\Documents\\GitHub\\Folder Maker 2.0\\FileMaker 2.0\\Module1.vb",
               "RelativeToolTip": "Module1.vb",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-07-20T22:52:29.474Z",
               "EditorCaption": ""
